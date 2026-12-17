@@ -1,0 +1,94 @@
+{
+    "Mostrar información": {
+        "prefix": "mostrar",
+        "body": [
+            "mostrar(${1:\"Texto\"})"
+        ],
+        "description": "Muestra información en la terminal."
+    },
+    "Solicitar información": {
+        "prefix": "solicitar",
+        "body": [
+            "solicitar(\"${1:Introduce un dato: }\")"
+        ],
+        "description": "Solicita información al usuario."
+    },
+    "Condicional": {
+        "prefix": "si",
+        "body": [
+            "si ${1:condicion}:",
+            "\t$0"
+        ],
+        "description": "Ejecuta instrucciones si se cumple una condición."
+    },
+    "Condicional completo": {
+        "prefix": "sinosi",
+        "body": [
+            "si ${1:condicion}:",
+            "\t${2:omitir}",
+            "sino:",
+            "\t$0"
+        ],
+        "description": "Crea una condición con una alternativa."
+    },
+    "Ciclo numerico": {
+        "prefix": "desde",
+        "body": [
+            "desde ${1:numero} = ${2:1} hasta ${3:10}:",
+            "\t$0"
+        ],
+        "description": "Crea un ciclo numerico inclusivo."
+    },
+    "Ciclo con incremento": {
+        "prefix": "desdep",
+        "body": [
+            "desde ${1:numero} = ${2:1} hasta ${3:10} paso ${4:2}:",
+            "\t$0"
+        ],
+        "description": "Crea un ciclo con incremento personalizado."
+    },
+    "Recorrer coleccion": {
+        "prefix": "por cada",
+        "body": [
+            "por cada ${1:elemento} en ${2:coleccion}:",
+            "\t$0"
+        ],
+        "description": "Recorre los elementos de una coleccion."
+    },
+    "Ciclo mientras": {
+        "prefix": "mientras",
+        "body": [
+            "mientras ${1:condicion}:",
+            "\t$0"
+        ],
+        "description": "Repite instrucciones mientras se cumpla una condición."
+    },
+    "Definir funcion": {
+        "prefix": "definir",
+        "body": [
+            "definir ${1:nombre}(${2:parametros}):",
+            "\t$0"
+        ],
+        "description": "Define una nueva función."
+    },
+    "Manejo de errores": {
+        "prefix": "intentar",
+        "body": [
+            "intentar:",
+            "\t${1:omitir}",
+            "excepto ${2:Error} como error:",
+            "\tmostrar(error)",
+            "finalmente:",
+            "\t$0"
+        ],
+        "description": "Controla los errores durante la ejecución."
+    },
+    "Definir clase": {
+        "prefix": "clase",
+        "body": [
+            "clase ${1:Nombre}:",
+            "\t$0"
+        ],
+        "description": "Define una nueva clase."
+    }
+}

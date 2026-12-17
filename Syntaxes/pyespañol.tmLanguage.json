@@ -1,0 +1,82 @@
+{
+    "name": "PyEspañol",
+    "scopeName": "source.pyespanol",
+    "patterns": [
+        {
+            "name": "comment.line.number-sign.pyespanol",
+            "match": "#.*$"
+        },
+        {
+            "name": "string.quoted.double.multiline.pyespanol",
+            "begin": "\"\"\"",
+            "end": "\"\"\""
+        },
+        {
+            "name": "string.quoted.single.multiline.pyespanol",
+            "begin": "'''",
+            "end": "'''"
+        },
+        {
+            "name": "string.quoted.double.pyespanol",
+            "begin": "\"",
+            "end": "\"",
+            "patterns": [
+                {
+                    "name": "constant.character.escape.pyespanol",
+                    "match": "\\\\."
+                }
+            ]
+        },
+        {
+            "name": "string.quoted.single.pyespanol",
+            "begin": "'",
+            "end": "'",
+            "patterns": [
+                {
+                    "name": "constant.character.escape.pyespanol",
+                    "match": "\\\\."
+                }
+            ]
+        },
+        {
+            "name": "keyword.control.pyespanol",
+            "match": "\\b(si|sino|o_si|desde|hasta|paso|por|cada|mientras|en|devolver|interrumpir|continuar|intentar|excepto|finalmente|lanzar|omitir|ceder|afirmar)\\b"
+        },
+        {
+            "name": "storage.type.pyespanol",
+            "match": "\\b(definir|clase)\\b"
+        },
+        {
+            "name": "keyword.other.pyespanol",
+            "match": "\\b(importar|de|con|como|eliminar|global|no_local)\\b"
+        },
+        {
+            "name": "keyword.operator.logical.pyespanol",
+            "match": "\\b(y|o|no|es)\\b"
+        },
+        {
+            "name": "constant.language.pyespanol",
+            "match": "\\b(Verdadero|Falso|Nulo)\\b"
+        },
+        {
+            "name": "support.function.builtin.pyespanol",
+            "match": "\\b(mostrar|solicitar|entero|decimal|texto|longitud|rango|rango_inclusivo|lista|diccionario|tupla|conjunto|sumar|maximo|minimo|ordenar|redondear|absoluto|tipo|abrir|enumerar)\\b"
+        },
+        {
+            "name": "support.class.exception.pyespanol",
+            "match": "\\b(Error|ErrorDe\\w+|ArchivoNoEncontrado)\\b"
+        },
+        {
+            "name": "entity.name.function.pyespanol",
+            "match": "\\b[\\p{L}_][\\p{L}\\p{N}_]*(?=\\s*\\()"
+        },
+        {
+            "name": "constant.numeric.pyespanol",
+            "match": "\\b\\d+(\\.\\d+)?\\b"
+        },
+        {
+            "name": "keyword.operator.pyespanol",
+            "match": "==|!=|>=|<=|\\*\\*|//|[+*/%=<>-]"
+        }
+    ]
+}

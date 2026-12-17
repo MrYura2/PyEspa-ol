@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.vsix
+*.exe
+.venv/
+venv/
+.vscode/
+Yura.pye
+programa.pye
+calculadora.pye
+prueba.py

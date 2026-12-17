@@ -1,0 +1,11 @@
+**/__pycache__/**
+**/*.pyc
+*.vsix
+.git/**
+.gitignore
+Yura.pye
+programa.pye
+calculadora.pye
+prueba.py
+instalador/**
+recursos/logo.png

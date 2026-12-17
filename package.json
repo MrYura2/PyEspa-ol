@@ -1,0 +1,85 @@
+{
+    "name": "pyespanol",
+    "displayName": "PyEspañol","icon": "recursos/icono.png",
+    "description": "Lenguaje de programación basado en Python en español",
+    "version": "0.6.0",
+    "publisher": "Yura",
+    "license": "MIT",
+    "author": "Daniel \"Yura\" Ocampo",
+    "repository": {
+    "type": "git",
+    "url": "https://github.com/MrYura2/PyEspa-ol.git"
+},
+    "engines": {
+        "vscode": "^1.85.0"
+    },
+    "categories": [
+        "Programming Languages",
+        "Snippets"
+    ],
+    "main": "./extension.js",
+    "contributes": {
+        "languages": [
+            {
+                "id": "pyespanol",
+                "aliases": [
+                    "PyEspañol",
+                    "pyespanol"
+                ],
+                "extensions": [
+                    ".pye"
+                ],
+                "configuration": "./configuracion-lenguaje.json"
+            }
+        ],
+        "grammars": [
+            {
+                "language": "pyespanol",
+                "scopeName": "source.pyespanol",
+                "path": "./Syntaxes/pyespañol.tmLanguage.json"
+            }
+        ],
+        "snippets": [
+            {
+                "language": "pyespanol",
+                "path": "./fragmentos.json"
+            }
+        ],
+        "commands": [
+            {
+                "command": "pyespanol.ejecutar",
+                "title": "Ejecutar PyEspañol",
+                "icon": "$(play)"
+            },
+            {
+                "command": "pyespanol.traducir",
+                "title": "Traducir a Python",
+                "icon": "$(arrow-swap)"
+            },
+            {
+                "command": "pyespanol.completo",
+                "title": "Ejecución completa",
+                "icon": "$(run-all)"
+            }
+        ],
+        "menus": {
+            "editor/title": [
+                {
+                    "command": "pyespanol.ejecutar",
+                    "when": "resourceLangId == pyespanol",
+                    "group": "navigation@1"
+                },
+                {
+                    "command": "pyespanol.traducir",
+                    "when": "resourceLangId == pyespanol",
+                    "group": "navigation@2"
+                },
+                {
+                    "command": "pyespanol.completo",
+                    "when": "resourceLangId == pyespanol",
+                    "group": "navigation@3"
+                }
+            ]
+        }
+    }
+}
